@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity Projects\\Dependency Injection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\utilities\\weakaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\utilities\\weakaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\utilities\\extension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\utilities\\extension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\services\\savesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\services\\savesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\system\\ui\\damageui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\ui\\damageui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\system\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\system\\gameplay\\scoresystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\gameplay\\scoresystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\core\\eventlistener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\eventlistener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|d:\\unity projects\\dependency injection\\assets\\scripts\\core\\eventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\eventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\installers\\gameinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\installers\\gameinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\core\\gameevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\gameevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|D:\\Unity Projects\\Dependency Injection\\assets\\scripts\\core\\igameevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36A98D59-4C75-BD90-1E16-A1E182BFBE6F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\igameevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventBus.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\EventBus.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\EventBus.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\EventBus.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\EventBus.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:56:18.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventListener.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\EventListener.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\EventListener.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\EventListener.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\EventListener.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:36:04.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GameEvent.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\GameEvent.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\GameEvent.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\GameEvent.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\GameEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:09:43.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGameEvent.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\IGameEvent.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\IGameEvent.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Core\\IGameEvent.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\IGameEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:04:06.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScoreSystem.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\System\\GamePlay\\ScoreSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\GamePlay\\ScoreSystem.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\System\\GamePlay\\ScoreSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\GamePlay\\ScoreSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:04:02.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DamageUI.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\System\\UI\\DamageUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\UI\\DamageUI.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\System\\UI\\DamageUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\UI\\DamageUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:04:00.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Extension.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Utilities\\Extension.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Utilities\\Extension.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Utilities\\Extension.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Utilities\\Extension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:03:58.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeakAction.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Utilities\\WeakAction.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Utilities\\WeakAction.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Utilities\\WeakAction.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Utilities\\WeakAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:03:58.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SaveSystem.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Services\\SaveSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Services\\SaveSystem.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Services\\SaveSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Services\\SaveSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:03:45.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnalyticsService.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Services\\AnalyticsService.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Services\\AnalyticsService.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Services\\AnalyticsService.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Services\\AnalyticsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:03:44.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameInstaller.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Installers\\GameInstaller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Installers\\GameInstaller.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\Installers\\GameInstaller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Installers\\GameInstaller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:03:43.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\System\\Player\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\Player\\PlayerHealth.cs",
+              "ToolTip": "D:\\Unity Projects\\Dependency Injection\\Assets\\Scripts\\System\\Player\\PlayerHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\Player\\PlayerHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:04:01.166Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
